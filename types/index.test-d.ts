@@ -7,3 +7,6 @@ const text = '<h1>What is Geostatistics?</h1> <script>var a = 1; b = 2;</script>
 const trimmedText = trimWords(text, 60, '...');
 
 console.log('Trimmed text: ', trimmedText);
+
+trimWords(text);
+trimWords(text, 20);

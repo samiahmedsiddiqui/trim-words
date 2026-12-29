@@ -1,6 +1,6 @@
 {
   "name": "trim-words",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Trims text to a certain number of words.",
   "main": "index.js",
   "types": "types/index.d.ts",
@@ -13,11 +13,9 @@
   "scripts": {
     "build": "rm -f index.js && tsc",
     "lint": "eslint .",
-    "lint:js": "eslint . --ext .js",
-    "lint:ts": "eslint . --ext .ts",
-    "test": "mocha test/all.js && npx tsd",
-    "test:trim": "mocha test/all.js",
-    "test:tsd": "npx tsd"
+    "test": "node --test test/all.js && tsd",
+    "test:trim": "node --test test/all.js",
+    "test:tsd": "tsd"
   },
   "repository": {
     "type": "git",
@@ -25,28 +23,38 @@
   },
   "keywords": [
     "trim",
+    "trim-words",
     "words",
+    "truncate",
+    "excerpt",
+    "strip-tags",
     "wp_trim_words",
-    "react",
-    "wordpress"
+    "wordpress",
+    "react"
   ],
-  "author": "Sami Ahmed Siddiqui <sami.siddiqui@yasglobal.com> (https://www.yasglobal.com/)",
+  "author": {
+    "name": "TrunkCode",
+    "url": "https://www.trunkcode.com/"
+  },
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/samiahmedsiddiqui/trim-words/issues"
   },
-  "homepage": "https://github.com/samiahmedsiddiqui/trim-words#readme",
+  "homepage": "https://www.trunkcode.com/products/trim-words/",
   "runkitExampleFilename": "test/runkitExample.js",
   "dependencies": {
     "trim-php": "^2.0.0"
   },
   "devDependencies": {
-    "@types/node": "^15.0.1",
-    "@typescript-eslint/eslint-plugin": "^4.20.0",
-    "@typescript-eslint/parser": "^4.20.0",
-    "eslint": "^7.23.0",
-    "mocha": "^8.3.2",
-    "tsd": "^0.14.0",
-    "typescript": "^4.2.3"
+    "@eslint/js": "10.0.1",
+    "@types/node": "20.19.43",
+    "eslint": "10.17.0",
+    "globals": "17.15.0",
+    "tsd": "0.33.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.79.0"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }
