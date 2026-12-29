@@ -7,7 +7,7 @@
   "files": [
     "LICENSE",
     "index.js",
-    "test/runkitExample.js",
+    "runkitExample.js",
     "types/index.d.ts"
   ],
   "scripts": {
@@ -41,7 +41,7 @@
     "url": "https://github.com/samiahmedsiddiqui/trim-words/issues"
   },
   "homepage": "https://www.trunkcode.com/products/trim-words/",
-  "runkitExampleFilename": "test/runkitExample.js",
+  "runkitExampleFilename": "runkitExample.js",
   "dependencies": {
     "trim-php": "^2.1.0"
   },
