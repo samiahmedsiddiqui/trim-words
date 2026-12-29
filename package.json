@@ -1,6 +1,6 @@
 {
   "name": "trim-words",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "Trims text to a certain number of words.",
   "main": "index.js",
   "types": "types/index.d.ts",
@@ -19,7 +19,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/samiahmedsiddiqui/trim-words.git"
+    "url": "git+https://github.com/samiahmedsiddiqui/trim-words.git"
   },
   "keywords": [
     "trim",
@@ -43,7 +43,7 @@
   "homepage": "https://www.trunkcode.com/products/trim-words/",
   "runkitExampleFilename": "test/runkitExample.js",
   "dependencies": {
-    "trim-php": "^2.0.0"
+    "trim-php": "^2.1.0"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",

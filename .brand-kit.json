@@ -1,0 +1,23 @@
+{
+	"name": "trim-words",
+	"platform": "npm",
+	"description": "Trims text to a certain number of words.",
+	"tagline": "Trim text or HTML to a set number of words",
+	"author": {
+		"name": "TrunkCode",
+		"url": "https://www.trunkcode.com/"
+	},
+	"homepage": "https://www.trunkcode.com/products/trim-words/",
+	"topics": [
+		"npm-package",
+		"trim",
+		"trim-words",
+		"words",
+		"truncate",
+		"excerpt",
+		"strip-tags",
+		"wordpress",
+		"react"
+	],
+	"license": "MIT"
+}
