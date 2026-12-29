@@ -1,6 +1,6 @@
 # trim-words
 
-[![NPM version][npm-image]][npm-url] [![Downloads][downloads-image]][npm-url] [![Build Status][travis-image]][travis-url] [![AppVeyor Build Status][appveyor-image]][appveyor-url] [![Dependency Status][dependency-image]][dependency-url]
+[![NPM version][npm-image]][npm-url] [![Downloads][downloads-image]][npm-url]
 
 Trims text to a certain number of words.
 
@@ -62,7 +62,7 @@ console.log('Trimmed Text is: ', trimmedText);
 |------------|:-------:|:--------:|:----------:|---------------------------------------------------|
 | text       |  String |    Yes   |            | Text to trim.                                     |
 | numWords   | Integer |    No    |    `55`    | Number of words.                                  |
-| more       |  String |    No    | `ahellip;` | What to append if the `text` needs to be trimmed. |
+| more       |  String |    No    | `&hellip;` | What to append if the `text` needs to be trimmed. |
 
 ## Return
 
@@ -75,12 +75,3 @@ This package is tested with the `Node.js` and `React` Application.
 [npm-image]: https://img.shields.io/npm/v/trim-words.svg
 [npm-url]: https://www.npmjs.com/package/trim-words
 [downloads-image]: https://img.shields.io/npm/dm/trim-words.svg
-
-[travis-image]: https://img.shields.io/travis/com/samiahmedsiddiqui/trim-words.svg?label=travis-ci
-[travis-url]: https://travis-ci.com/samiahmedsiddiqui/trim-words
-
-[appveyor-url]: https://ci.appveyor.com/project/samiahmedsiddiqui/trim-words
-[appveyor-image]: https://img.shields.io/appveyor/ci/samiahmedsiddiqui/trim-words.svg?label=appveyor
-
-[dependency-image]: https://img.shields.io/david/samiahmedsiddiqui/trim-words.svg
-[dependency-url]: https://david-dm.org/samiahmedsiddiqui/trim-words

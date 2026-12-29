@@ -1,5 +1,20 @@
 # trim-words changelog
 
+## 2.1.0 - Unreleased
+
+### Fix
+
+- Words no longer run together when block tags or line breaks sit between them, for example `<p>one</p><p>two</p>`.
+- Non-breaking and other Unicode spaces now separate words.
+- `numWords` that is zero, negative or not a number falls back to the default of 55.
+- Missing text returns an empty string, and numbers are converted to text, instead of throwing an error.
+- TypeScript: `numWords` and `more` are optional, as documented.
+
+### Maintenance
+
+- Updated the development tools (ESLint 10, TypeScript 5.9, tsd 0.33), moved the tests to Node.js's built-in test runner and removed the old Travis CI and AppVeyor setup.
+- Package details now point to TrunkCode.
+
 ## 2.0.0 - Apr 30, 2021
 
 ### Enhancement
