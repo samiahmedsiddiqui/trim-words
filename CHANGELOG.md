@@ -1,6 +1,13 @@
 # trim-words changelog
 
-## 2.1.0 - Unreleased
+## 2.1.1 - Dec 29, 2026
+
+### Maintenance
+
+- Requires `trim-php` 2.1.0 or newer.
+- CI, releases (npm trusted publishing), Dependabot and community files now come from `trunkcode/npm-package-tools`.
+
+## 2.1.0 - Dec 29, 2026
 
 ### Fix
 
